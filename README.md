@@ -11,7 +11,6 @@
 | :--- | :--- |
 | **Degree** | B.Tech in Electronics and Communication Engineering (2022 – 2026) |
 | **Institute** | Vellore Institute of Technology (VIT), Vellore |
-| **Academic Record** | CGPA: 8.32 \| Class XII: 92.8% \| Class X: 91.6% |
 | **Target Roles** | Business Analyst, Associate Product Manager, Operations / Strategy Trainee, Founder's Office |
 | **Location Preference** | Delhi NCR, Bangalore, Pune |
 | **Contact** | +91-9424689239 \| thetanmaymishraa@gmail.com |
